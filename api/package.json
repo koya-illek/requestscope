@@ -16,6 +16,6 @@
     "wrangler": "^4.162.0"
   },
   "dependencies": {
-    "tldts": "^7.4.16"
+    "tldts": "^7.6.10"
   }
 }
